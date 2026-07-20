@@ -10,12 +10,12 @@ import asyncio
 import edge_tts
 
 # Directory Configuration
-BASE_DIR = r"C:\WORK\VideoPipeline"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 TEMP_DIR = os.path.join(BASE_DIR, "temp")
 OUTPUT_DIR = os.path.join(BASE_DIR, "output")
 OLLAMA_API_URL = "http://localhost:11434/api/generate"
 XTTS_API_URL = "http://127.0.0.1:8000/tts"
-SPEAKER_REFERENCE = r"C:\WORK\VideoPipeline\dhruv_voice.wav"
+SPEAKER_REFERENCE = os.path.join(BASE_DIR, "dhruv_voice.wav")
 
 # Ensure directories exist
 os.makedirs(TEMP_DIR, exist_ok=True)

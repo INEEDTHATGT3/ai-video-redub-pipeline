@@ -4,8 +4,8 @@ import subprocess
 from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
-WATCH_DIR = r"C:\WORK\VideoPipeline\input"
-PIPELINE_SCRIPT = r"C:\WORK\VideoPipeline\pipeline.py"
+WATCH_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "input")
+PIPELINE_SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pipeline.py")
 
 class VideoHandler(FileSystemEventHandler):
     def on_created(self, event):
