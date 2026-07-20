@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor
+.vscode/
+
+# Runtime data — media in/out, temp artifacts
+input/
+output/
+temp/
+
+# Personal voice reference sample (not for public repo)
+*.wav
+
+# Logs
+*.log

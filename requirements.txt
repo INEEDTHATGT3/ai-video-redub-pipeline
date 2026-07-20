@@ -1,0 +1,4 @@
+faster-whisper
+edge-tts
+watchdog
+requests
